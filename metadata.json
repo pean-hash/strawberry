@@ -1,0 +1,6 @@
+{
+  "name": "莓園農誌 — 草莓種植實務與互動實驗室",
+  "description": "從選苗定植、土壤配比、環境參數模擬到病蟲害診斷的完整草莓栽培互動指南。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
